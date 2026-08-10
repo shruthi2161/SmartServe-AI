@@ -116,9 +116,10 @@ Features
 # -------------------------------------------------
 
 df = pd.read_excel(
-    "dataset/smartserve_dataset.xlsx",
+    "smartserve_dataset.xlsx",
     engine="openpyxl"
 )
+
 
 df.columns = df.columns.str.strip()
 
